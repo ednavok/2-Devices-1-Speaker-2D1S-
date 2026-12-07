@@ -1,0 +1,12 @@
+# Build outputs (upload releases under GitHub Releases instead)
+dist/
+*.exe
+*.pdb
+
+# IDE / OS files
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
